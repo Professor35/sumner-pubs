@@ -20,20 +20,20 @@
   },
   "cp4": {
    "edition": "2026",
-   "pages": 461,
-   "items": 52,
-   "sha": "a8139389740d2d59ad78a0b6f316395da9edc83d9f497e353e3d7e16d613d677",
+   "pages": 459,
+   "items": 55,
+   "sha": "226f2112efa4d57e540a8cb6c6f29dbec261d17cff8309a525a28d49b123bbd7",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:38.728Z",
+   "built": "2026-12-03T05:41:43.699Z",
    "mb": 6.8
   },
   "cp5": {
    "edition": "2026",
-   "pages": 610,
-   "items": 88,
-   "sha": "69bf8f2490ae2fc85054813073c74881b5f2f51b22ba2ea7ccd2d1da59530ed5",
+   "pages": 612,
+   "items": 89,
+   "sha": "9e6040804feea5bc4b6faec748340b15ebd601636da0169f605df7a380b2078a",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:44.671Z",
+   "built": "2026-12-03T05:41:48.517Z",
    "mb": 8.1
   },
   "nga123": {
@@ -355,63 +355,63 @@
    "edition": "2026",
    "pages": 440,
    "items": 46,
-   "sha": "a311e2d90f45bd3dc2eab5e6d14439078c0fafebae09a3644b07830e81dee396",
+   "sha": "ad82426193600421103cecebe3fb167a04571619ca7056ffff52c60028212b81",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:27.250Z",
+   "built": "2026-12-03T05:41:33.090Z",
    "mb": 7.4
   },
   "cp2": {
    "edition": "2027",
    "pages": 446,
    "items": 42,
-   "sha": "58f83b297f10c29d79d98cfa0fa8baa1c9d73ae9af93723e0e0bd6743dfe86e8",
+   "sha": "579577adf14c5f4bfc3706ca7a018877310b588f45f6971dabedd400d10cc0ee",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:31.248Z",
+   "built": "2026-12-03T05:41:36.961Z",
    "mb": 7.5
   },
   "cp3": {
    "edition": "2026",
-   "pages": 403,
-   "items": 43,
-   "sha": "b41cd4142ddb080836cdf62b7245250e647b43ed21dad814e29e5168b0238839",
+   "pages": 405,
+   "items": 46,
+   "sha": "d70f67459604af95b7b8a1245bc6a86caa9d1770114c46cc55c00a45a0e37c65",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:34.757Z",
+   "built": "2026-12-03T05:41:40.180Z",
    "mb": 6.9
   },
   "cp6": {
    "edition": "2026",
    "pages": 543,
    "items": 61,
-   "sha": "b6d7b4ef8c70458489b49c8db709742d8df6aca1f2f8888fef6506bcf030da8e",
+   "sha": "c6471c70873d49866a12cdcdcb9170273a6fb420158989c8163f8118fc19cf0b",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:49.344Z",
+   "built": "2026-12-03T05:41:52.590Z",
    "mb": 7.7
   },
   "cp7": {
    "edition": "2026",
    "pages": 382,
    "items": 56,
-   "sha": "658bdad5bdf394c2053e978650442beef09b7982e5318376ba0b2c9f08be957c",
+   "sha": "e7c73a2fb13e28fa39879774388092d564ab5c20e520b4ae5fdf9e92a3018730",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:53.161Z",
+   "built": "2026-12-03T05:41:55.515Z",
    "mb": 4.7
   },
   "cp8": {
    "edition": "2026",
    "pages": 422,
    "items": 16,
-   "sha": "49f5085498133762a0b26cbf7da08ae678eddb24af654c8aa2c32edbb491993e",
+   "sha": "91aead0b80c93a4f8d2fa4a5c77606f43a9fe25efa3278e8889e6de01e1ddea8",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:10:56.884Z",
+   "built": "2026-12-03T05:41:58.817Z",
    "mb": 7.5
   },
   "cp9": {
    "edition": "2026",
    "pages": 550,
    "items": 46,
-   "sha": "8c1fb29a1daaed7ddca914d1c61ea054f55b486e82de16a4f04b6847e2c96ecd",
+   "sha": "b52202950497c1ed9d6de0bb86ef658ad25f1d140c6cd8dfb80dd981acd03740",
    "rules": "3114b88c5c1f",
-   "built": "2026-11-03T04:11:01.758Z",
+   "built": "2026-12-03T05:42:03.287Z",
    "mb": 9.8
   },
   "nga117": {
@@ -469,5 +469,5 @@
    "mb": 5.5
   }
  },
- "built": "2026-11-03T04:11:15.424Z"
+ "built": "2026-12-03T05:42:52.789Z"
 }
