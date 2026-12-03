@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T03:04:18.224Z",
+ "built": "2026-12-03T07:50:07.900Z",
  "note": "Warnings in force read from each coordinator's own website. Check the source before relying on them.",
  "sources": [
   {
@@ -10,7 +10,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 75819,
-   "fetched": "2026-12-02T03:04:19.895Z",
+   "fetched": "2026-12-03T07:50:08.624Z",
    "count": 5,
    "status": "ok"
   },
@@ -22,7 +22,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 82543,
-   "fetched": "2026-12-02T03:04:20.753Z",
+   "fetched": "2026-12-03T07:50:09.707Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -34,7 +34,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 4354,
-   "fetched": "2026-12-02T03:04:21.576Z",
+   "fetched": "2026-12-03T07:50:10.501Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -46,7 +46,7 @@
    "kind": "page",
    "http": 403,
    "bytes": 5847,
-   "fetched": "2026-12-02T03:04:21.804Z",
+   "fetched": "2026-12-03T07:50:10.704Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -58,7 +58,7 @@
    "kind": "page",
    "http": 404,
    "bytes": 355,
-   "fetched": "2026-12-02T03:04:23.017Z",
+   "fetched": "2026-12-03T07:50:11.799Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -69,9 +69,9 @@
    "url": "https://www.operations.amsa.gov.au/AMSA.Web.MSIPublication/Home",
    "kind": "page",
    "http": 200,
-   "bytes": 20040,
-   "fetched": "2026-12-02T03:04:24.351Z",
-   "count": 5,
+   "bytes": 19372,
+   "fetched": "2026-12-03T07:50:13.107Z",
+   "count": 4,
    "status": "ok"
   },
   {
@@ -82,8 +82,8 @@
    "kind": "page",
    "http": 200,
    "bytes": 7990,
-   "fetched": "2026-12-02T03:04:26.210Z",
-   "count": 20,
+   "fetched": "2026-12-03T07:50:14.216Z",
+   "count": 21,
    "status": "ok"
   },
   {
@@ -94,7 +94,7 @@
    "kind": "page",
    "http": 403,
    "bytes": 5679,
-   "fetched": "2026-12-02T03:04:30.002Z",
+   "fetched": "2026-12-03T07:50:18.098Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -106,7 +106,7 @@
    "kind": "page",
    "http": 405,
    "bytes": 2235,
-   "fetched": "2026-12-02T03:04:30.275Z",
+   "fetched": "2026-12-03T07:50:18.334Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -117,8 +117,8 @@
    "url": "https://www.dhn.mil.pe/portal/navarea/radioavisos-warnings",
    "kind": "page",
    "http": 200,
-   "bytes": 52589,
-   "fetched": "2026-12-02T03:04:31.341Z",
+   "bytes": 52677,
+   "fetched": "2026-12-03T07:50:19.043Z",
    "count": 1,
    "status": "ok"
   },
@@ -130,7 +130,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 1229827,
-   "fetched": "2026-12-02T03:04:34.195Z",
+   "fetched": "2026-12-03T07:50:21.325Z",
    "count": 50,
    "status": "ok"
   },
@@ -141,8 +141,8 @@
    "url": "http://www.navarea-xix.no/",
    "kind": "page",
    "http": 200,
-   "bytes": 7412,
-   "fetched": "2026-12-02T03:04:35.943Z",
+   "bytes": 6613,
+   "fetched": "2026-12-03T07:50:23.094Z",
    "count": 2,
    "status": "ok"
   },
@@ -154,7 +154,7 @@
    "kind": "inforce",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:04:45.960Z",
+   "fetched": "2026-12-03T07:50:32.836Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -167,7 +167,7 @@
    "kind": "inforce",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:04:52.869Z",
+   "fetched": "2026-12-03T07:50:42.168Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -180,7 +180,7 @@
    "kind": "inforce",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:05:02.882Z",
+   "fetched": "2026-12-03T07:50:52.177Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -193,7 +193,7 @@
    "kind": "inforce",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:05:10.444Z",
+   "fetched": "2026-12-03T07:51:02.190Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -206,7 +206,7 @@
    "kind": "inforce",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:05:20.485Z",
+   "fetched": "2026-12-03T07:51:11.102Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -219,7 +219,7 @@
    "kind": "discover",
    "http": 0,
    "bytes": 0,
-   "fetched": "2026-12-02T03:05:27.793Z",
+   "fetched": "2026-12-03T07:51:21.112Z",
    "count": 0,
    "status": "nothing found",
    "scripts": 0
