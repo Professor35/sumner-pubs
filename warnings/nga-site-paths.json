@@ -1,4 +1,13 @@
 {
- "scripts": [],
- "paths": []
+ "scripts": [
+  "https://cdn.nga.mil/libs/ecobar/versions/3.1.0/ecobar.min.js"
+ ],
+ "paths": [
+  "apology_objects/DailyMemARC.txt",
+  "apology_objects/DailyMemIV.txt",
+  "apology_objects/DailyMemLAN.txt",
+  "apology_objects/DailyMemPAC.txt",
+  "apology_objects/DailyMemXII.txt",
+  "hideClassificationWarning"
+ ]
 }
