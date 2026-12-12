@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T15:24:23.051Z",
+ "built": "2026-12-12T09:45:48.773Z",
  "note": "Warnings in force read from each coordinator's own website. Check the source before relying on them.",
  "sources": [
   {
@@ -9,8 +9,8 @@
    "url": "https://msi.admiralty.co.uk/RadioNavigationalWarnings",
    "kind": "page",
    "http": 200,
-   "bytes": 78939,
-   "fetched": "2026-12-11T15:24:23.706Z",
+   "bytes": 75832,
+   "fetched": "2026-12-12T09:45:49.665Z",
    "count": 5,
    "status": "ok"
   },
@@ -22,7 +22,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 82543,
-   "fetched": "2026-12-11T15:24:24.630Z",
+   "fetched": "2026-12-12T09:45:50.484Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -34,7 +34,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 4354,
-   "fetched": "2026-12-11T15:24:25.536Z",
+   "fetched": "2026-12-12T09:45:51.447Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -45,8 +45,8 @@
    "url": "https://www.marinha.mil.br/chm/dados-do-segnav-aviso-radionautico-tela",
    "kind": "page",
    "http": 403,
-   "bytes": 5658,
-   "fetched": "2026-12-11T15:24:25.778Z",
+   "bytes": 5666,
+   "fetched": "2026-12-12T09:45:51.661Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -58,7 +58,7 @@
    "kind": "page",
    "http": 404,
    "bytes": 355,
-   "fetched": "2026-12-11T15:24:26.868Z",
+   "fetched": "2026-12-12T09:45:53.556Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -69,9 +69,9 @@
    "url": "https://www.operations.amsa.gov.au/AMSA.Web.MSIPublication/Home",
    "kind": "page",
    "http": 200,
-   "bytes": 21524,
-   "fetched": "2026-12-11T15:24:28.338Z",
-   "count": 6,
+   "bytes": 20510,
+   "fetched": "2026-12-12T09:45:55.249Z",
+   "count": 5,
    "status": "ok"
   },
   {
@@ -82,7 +82,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 7990,
-   "fetched": "2026-12-11T15:24:29.676Z",
+   "fetched": "2026-12-12T09:45:56.321Z",
    "count": 19,
    "status": "ok"
   },
@@ -93,8 +93,8 @@
    "url": "https://www.maritimenz.govt.nz/navarea",
    "kind": "page",
    "http": 403,
-   "bytes": 5497,
-   "fetched": "2026-12-11T15:24:33.607Z",
+   "bytes": 5509,
+   "fetched": "2026-12-12T09:45:59.870Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -106,7 +106,7 @@
    "kind": "page",
    "http": 405,
    "bytes": 2235,
-   "fetched": "2026-12-11T15:24:33.918Z",
+   "fetched": "2026-12-12T09:46:00.190Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -117,8 +117,8 @@
    "url": "https://www.dhn.mil.pe/portal/navarea/radioavisos-warnings",
    "kind": "page",
    "http": 200,
-   "bytes": 56650,
-   "fetched": "2026-12-11T15:24:34.627Z",
+   "bytes": 56219,
+   "fetched": "2026-12-12T09:46:01.099Z",
    "count": 3,
    "status": "ok"
   },
@@ -130,7 +130,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 1227608,
-   "fetched": "2026-12-11T15:24:36.417Z",
+   "fetched": "2026-12-12T09:46:04.158Z",
    "count": 50,
    "status": "ok"
   },
@@ -141,8 +141,8 @@
    "url": "http://www.navarea-xix.no/",
    "kind": "page",
    "http": 200,
-   "bytes": 8180,
-   "fetched": "2026-12-11T15:24:37.947Z",
+   "bytes": 8193,
+   "fetched": "2026-12-12T09:46:05.901Z",
    "count": 3,
    "status": "ok"
   },
@@ -154,7 +154,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 24414,
-   "fetched": "2026-12-11T15:24:41.378Z",
+   "fetched": "2026-12-12T09:46:08.480Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -166,8 +166,8 @@
    "url": "https://msi.nga.mil/api/publications/download?type=view&key=16694640%2FSFH00000%2FDailyMemXII.txt",
    "kind": "inforce",
    "http": 503,
-   "bytes": 24414,
-   "fetched": "2026-12-11T15:24:43.709Z",
+   "bytes": 24415,
+   "fetched": "2026-12-12T09:46:10.693Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -179,8 +179,8 @@
    "url": "https://msi.nga.mil/api/publications/download?type=view&key=16694640%2FSFH00000%2FDailyMemLAN.txt",
    "kind": "inforce",
    "http": 503,
-   "bytes": 24414,
-   "fetched": "2026-12-11T15:24:46.709Z",
+   "bytes": 24415,
+   "fetched": "2026-12-12T09:46:13.015Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -193,7 +193,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 24415,
-   "fetched": "2026-12-11T15:24:49.102Z",
+   "fetched": "2026-12-12T09:46:15.241Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -205,8 +205,8 @@
    "url": "https://msi.nga.mil/api/publications/download?type=view&key=16694640%2FSFH00000%2FDailyMemARC.txt",
    "kind": "inforce",
    "http": 503,
-   "bytes": 24414,
-   "fetched": "2026-12-11T15:24:51.609Z",
+   "bytes": 24415,
+   "fetched": "2026-12-12T09:46:17.460Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -218,8 +218,8 @@
    "url": "https://msi.nga.mil/NavWarnings",
    "kind": "discover",
    "http": 503,
-   "bytes": 24415,
-   "fetched": "2026-12-11T15:24:53.909Z",
+   "bytes": 24414,
+   "fetched": "2026-12-12T09:46:19.727Z",
    "count": 6,
    "status": "ok",
    "scripts": 1
