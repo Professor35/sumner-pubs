@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T22:11:27.199Z",
+ "built": "2026-12-19T05:28:04.413Z",
  "note": "Warnings in force read from each coordinator's own website. Check the source before relying on them.",
  "sources": [
   {
@@ -10,7 +10,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 75446,
-   "fetched": "2026-12-18T22:11:28.188Z",
+   "fetched": "2026-12-19T05:28:06.326Z",
    "count": 4,
    "status": "ok"
   },
@@ -22,7 +22,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 82543,
-   "fetched": "2026-12-18T22:11:28.944Z",
+   "fetched": "2026-12-19T05:28:07.233Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -34,7 +34,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 4354,
-   "fetched": "2026-12-18T22:11:29.839Z",
+   "fetched": "2026-12-19T05:28:08.034Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -45,8 +45,8 @@
    "url": "https://www.marinha.mil.br/chm/dados-do-segnav-aviso-radionautico-tela",
    "kind": "page",
    "http": 403,
-   "bytes": 5663,
-   "fetched": "2026-12-18T22:11:30.025Z",
+   "bytes": 5665,
+   "fetched": "2026-12-19T05:28:08.215Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -56,9 +56,9 @@
    "name": "South African Navy Hydrographic Office (NAVAREA VII)",
    "url": "https://www.sanho.co.za/_navarea7_bulletins/bulletin.htm",
    "kind": "page",
-   "http": 403,
-   "bytes": 107,
-   "fetched": "2026-12-18T22:11:31.016Z",
+   "http": 404,
+   "bytes": 355,
+   "fetched": "2026-12-19T05:28:09.186Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -69,8 +69,8 @@
    "url": "https://www.operations.amsa.gov.au/AMSA.Web.MSIPublication/Home",
    "kind": "page",
    "http": 200,
-   "bytes": 20884,
-   "fetched": "2026-12-18T22:11:32.519Z",
+   "bytes": 20689,
+   "fetched": "2026-12-19T05:28:10.968Z",
    "count": 8,
    "status": "ok"
   },
@@ -82,7 +82,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 7990,
-   "fetched": "2026-12-18T22:11:33.510Z",
+   "fetched": "2026-12-19T05:28:12.263Z",
    "count": 22,
    "status": "ok"
   },
@@ -93,8 +93,8 @@
    "url": "https://www.maritimenz.govt.nz/navarea",
    "kind": "page",
    "http": 403,
-   "bytes": 5504,
-   "fetched": "2026-12-18T22:11:38.286Z",
+   "bytes": 5510,
+   "fetched": "2026-12-19T05:28:17.105Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -106,7 +106,7 @@
    "kind": "page",
    "http": 405,
    "bytes": 2235,
-   "fetched": "2026-12-18T22:11:38.544Z",
+   "fetched": "2026-12-19T05:28:17.414Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -117,9 +117,9 @@
    "url": "https://www.dhn.mil.pe/portal/navarea/radioavisos-warnings",
    "kind": "page",
    "http": 200,
-   "bytes": 52217,
-   "fetched": "2026-12-18T22:11:39.144Z",
-   "count": 1,
+   "bytes": 52614,
+   "fetched": "2026-12-19T05:28:18.011Z",
+   "count": 2,
    "status": "ok"
   },
   {
@@ -128,12 +128,11 @@
    "name": "Canadian Coast Guard (NAVAREA XVII and XVIII)",
    "url": "https://nis.ccg-gcc.gc.ca/public/rest/messages/en/search-navareas?page=1&maxHits=100",
    "kind": "page",
-   "http": 0,
-   "bytes": 0,
-   "fetched": "2026-12-18T22:11:49.326Z",
+   "http": 200,
+   "bytes": 1227608,
+   "fetched": "2026-12-19T05:28:19.870Z",
    "count": 50,
-   "status": "ok",
-   "kept": "2026-12-18T13:01:37.649Z"
+   "status": "ok"
   },
   {
    "id": "navarea-19",
@@ -143,7 +142,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 6521,
-   "fetched": "2026-12-18T22:11:50.943Z",
+   "fetched": "2026-12-19T05:28:21.507Z",
    "count": 2,
    "status": "ok"
   },
@@ -155,7 +154,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:11:53.770Z",
+   "fetched": "2026-12-19T05:28:23.967Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -168,7 +167,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:11:55.900Z",
+   "fetched": "2026-12-19T05:28:26.166Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -181,7 +180,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:11:58.083Z",
+   "fetched": "2026-12-19T05:28:28.358Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -194,7 +193,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:12:00.493Z",
+   "fetched": "2026-12-19T05:28:30.537Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -207,7 +206,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:12:02.927Z",
+   "fetched": "2026-12-19T05:28:32.729Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -220,7 +219,7 @@
    "kind": "discover",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-18T22:12:05.305Z",
+   "fetched": "2026-12-19T05:28:34.991Z",
    "count": 6,
    "status": "ok",
    "scripts": 1
