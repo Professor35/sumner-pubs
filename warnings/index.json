@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T05:28:04.413Z",
+ "built": "2026-12-19T12:31:43.827Z",
  "note": "Warnings in force read from each coordinator's own website. Check the source before relying on them.",
  "sources": [
   {
@@ -9,8 +9,8 @@
    "url": "https://msi.admiralty.co.uk/RadioNavigationalWarnings",
    "kind": "page",
    "http": 200,
-   "bytes": 75446,
-   "fetched": "2026-12-19T05:28:06.326Z",
+   "bytes": 72278,
+   "fetched": "2026-12-19T12:31:44.523Z",
    "count": 4,
    "status": "ok"
   },
@@ -22,7 +22,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 82543,
-   "fetched": "2026-12-19T05:28:07.233Z",
+   "fetched": "2026-12-19T12:31:45.432Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -34,7 +34,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 4354,
-   "fetched": "2026-12-19T05:28:08.034Z",
+   "fetched": "2026-12-19T12:31:46.198Z",
    "count": 0,
    "status": "no warnings read"
   },
@@ -45,8 +45,8 @@
    "url": "https://www.marinha.mil.br/chm/dados-do-segnav-aviso-radionautico-tela",
    "kind": "page",
    "http": 403,
-   "bytes": 5665,
-   "fetched": "2026-12-19T05:28:08.215Z",
+   "bytes": 5669,
+   "fetched": "2026-12-19T12:31:46.366Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -58,7 +58,7 @@
    "kind": "page",
    "http": 404,
    "bytes": 355,
-   "fetched": "2026-12-19T05:28:09.186Z",
+   "fetched": "2026-12-19T12:31:47.370Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -70,7 +70,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 20689,
-   "fetched": "2026-12-19T05:28:10.968Z",
+   "fetched": "2026-12-19T12:31:49.177Z",
    "count": 8,
    "status": "ok"
   },
@@ -82,7 +82,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 7990,
-   "fetched": "2026-12-19T05:28:12.263Z",
+   "fetched": "2026-12-19T12:31:49.981Z",
    "count": 22,
    "status": "ok"
   },
@@ -93,8 +93,8 @@
    "url": "https://www.maritimenz.govt.nz/navarea",
    "kind": "page",
    "http": 403,
-   "bytes": 5510,
-   "fetched": "2026-12-19T05:28:17.105Z",
+   "bytes": 5507,
+   "fetched": "2026-12-19T12:31:54.887Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -106,7 +106,7 @@
    "kind": "page",
    "http": 405,
    "bytes": 2235,
-   "fetched": "2026-12-19T05:28:17.414Z",
+   "fetched": "2026-12-19T12:31:55.169Z",
    "count": 0,
    "status": "blocks robots"
   },
@@ -118,7 +118,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 52614,
-   "fetched": "2026-12-19T05:28:18.011Z",
+   "fetched": "2026-12-19T12:31:55.755Z",
    "count": 2,
    "status": "ok"
   },
@@ -130,7 +130,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 1227608,
-   "fetched": "2026-12-19T05:28:19.870Z",
+   "fetched": "2026-12-19T12:31:59.308Z",
    "count": 50,
    "status": "ok"
   },
@@ -142,7 +142,7 @@
    "kind": "page",
    "http": 200,
    "bytes": 6521,
-   "fetched": "2026-12-19T05:28:21.507Z",
+   "fetched": "2026-12-19T12:32:00.928Z",
    "count": 2,
    "status": "ok"
   },
@@ -154,7 +154,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:23.967Z",
+   "fetched": "2026-12-19T12:32:03.329Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -167,7 +167,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:26.166Z",
+   "fetched": "2026-12-19T12:32:05.477Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -180,7 +180,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:28.358Z",
+   "fetched": "2026-12-19T12:32:07.632Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -193,7 +193,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:30.537Z",
+   "fetched": "2026-12-19T12:32:09.832Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -206,7 +206,7 @@
    "kind": "inforce",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:32.729Z",
+   "fetched": "2026-12-19T12:32:11.984Z",
    "count": 0,
    "asOf": "",
    "status": "unreachable"
@@ -219,7 +219,7 @@
    "kind": "discover",
    "http": 503,
    "bytes": 27137,
-   "fetched": "2026-12-19T05:28:34.991Z",
+   "fetched": "2026-12-19T12:32:14.130Z",
    "count": 6,
    "status": "ok",
    "scripts": 1
